@@ -1,0 +1,35 @@
+# --- Environnement Python ---
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Secrets et Configuration (CRUCIAL) ---
+.env
+.env.*
+!.env.example
+
+# --- Base de données ---
+*.db
+*.sqlite3
+# Si tu utilises Postgres/MySQL, on ignore les logs mais pas les scripts
+*.log
+
+# --- Éditeurs de code (IDE) ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Tests et Qualité ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
